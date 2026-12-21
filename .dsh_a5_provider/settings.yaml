@@ -1,0 +1,6 @@
+providers:
+  - name: xing-intent
+    kind: openai-compatible
+    config:
+      base_url: "https://api-maas.teleai.com.cn/v1"
+      api_key: "sk-I1G8HyiXOXxQqbaYy9CTlMqIhtSVNVxAukMOmYpZNa8Uac2SYMDY"
